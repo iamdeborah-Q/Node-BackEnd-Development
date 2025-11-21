@@ -1,0 +1,63 @@
+/* Container for the form */
+form {
+    max-width: 450px;
+    margin: 3rem auto;
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Space between each form group */
+.form-control {
+    margin: 1rem 0;
+}
+
+/* Ensure label, input, and textarea stack neatly */
+.form-control label,
+.form-control input,
+.form-control textarea {
+    display: block;
+    width: 100%;
+    font-size: 1rem;
+}
+
+/* Add spacing and styling for inputs and textareas */
+.form-control input,
+.form-control textarea {
+    border: 1px solid #a1a1a1;
+    border-radius: 6px;
+    font: inherit;
+    padding: 0.6rem;
+    margin-top: 0.4rem;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Focus effect */
+.form-control input:focus,
+.form-control textarea:focus {
+    outline: none;
+    border-color: #00695c;
+    box-shadow: 0 0 6px rgba(0, 105, 92, 0.4);
+}
+
+/* Button styling */
+button {
+    display: block;
+    width: 100%;
+    background-color: #00695c;
+    color: #fff;
+    border: none;
+    padding: 0.8rem;
+    font-size: 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Hover and focus effect for button */
+button:hover,
+button:focus {
+    background-color: #004d40;
+}

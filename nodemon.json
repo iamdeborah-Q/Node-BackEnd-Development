@@ -1,0 +1,30 @@
+{
+  "watch": ["server.js", "controllers"],
+  "ext": "js,json",
+  "ignore": ["node_modules"],
+  "env": {
+    "MONGO_USER": "JohnDoe",
+    "MONGO_PASSWORD": "W3dihgXH4uPxj7Vn",
+    "MONGO_DEFAULT_DATABASE": "Shop",
+    "PORT": "3000"
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
